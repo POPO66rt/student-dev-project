@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Un petit tableau de bord pour organiser un projet scolaire en équipe.">
+  <title>Class Project Hub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="hero">
+      <p class="eyebrow">STUDENT DEV PROJECT</p>
+      <h1>Class Project Hub</h1>
+      <p class="intro">Organisez votre travail, suivez les tâches et avancez ensemble.</p>
+    </header>
+
+    <section class="panel" aria-labelledby="add-title">
+      <h2 id="add-title">Ajouter une tâche</h2>
+      <form id="task-form">
+        <label for="task-title">Nom de la tâche</label>
+        <input id="task-title" name="title" maxlength="80" placeholder="Ex. Créer la page d'accueil" required>
+        <label for="task-owner">Responsable (facultatif)</label>
+        <input id="task-owner" name="owner" maxlength="40" placeholder="Ex. Paul">
+        <button type="submit">Ajouter la tâche</button>
+      </form>
+    </section>
+
+    <section class="panel" aria-labelledby="tasks-title">
+      <div class="section-heading">
+        <h2 id="tasks-title">Tâches de l'équipe</h2>
+        <span id="task-count" class="count">0 tâche</span>
+      </div>
+      <ul id="task-list" class="task-list"></ul>
+      <p id="empty-state" class="empty">Aucune tâche pour le moment. Ajoutez la première !</p>
+      <button id="clear-done" class="secondary" type="button">Supprimer les tâches terminées</button>
+    </section>
+
+    <footer>Projet de démonstration créé pour apprendre le développement web en équipe.</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
